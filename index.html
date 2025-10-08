@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ta">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>உணவே மருந்து - Unavea Marunthu</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>🌿 உணவே மருந்து</h1>
+            <p class="tagline">பாரம்பரிய சித்த மருத்துவ தீர்வுகள்</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="search-section">
+            <div class="search-card">
+                <h2>உங்கள் உடல்நலப் பிரச்சினையை பகிருங்கள்</h2>
+                <div class="input-group">
+                    <textarea id="problemInput"
+                        placeholder="உதாரணம்: காய்ச்சல், fever, headache வந்துது, stomach upset..." rows="4"></textarea>
+                    <button id="searchBtn" class="search-btn">தீர்வு தேடுங்கள்</button>
+                </div>
+                <div class="language-info">
+                    <small>💬 தமிழ், English, அல்லது Thunglish-ல் உங்கள் பிரச்சினையை எழுதலாம்</small>
+                </div>
+            </div>
+        </section>
+
+        <section id="resultsSection" class="results-section" style="display: none;">
+            <div class="remedy-card">
+                <h3 id="remedyTitle">சித்த மருத்துவ தீர்வு</h3>
+                <div id="remedyContent"></div>
+            </div>
+        </section>
+
+        <section class="common-problems">
+            <h2>பொதுவான உடல்நலப் பிரச்சினைகள்</h2>
+            <div class="problem-grid">
+                <div class="problem-card" data-problem="fever">
+                    <div class="problem-icon">🤒</div>
+                    <h3>காய்ச்சல்</h3>
+                    <p>சாதாரண காய்ச்சலுக்கான இயற்கை தீர்வுகள்</p>
+                </div>
+                <div class="problem-card" data-problem="headache">
+                    <div class="problem-icon">🤕</div>
+                    <h3>தலைவலி</h3>
+                    <p>தலைவலி நீக்கும் பாரம்பரிய முறைகள்</p>
+                </div>
+                <div class="problem-card" data-problem="stomach">
+                    <div class="problem-icon">🤢</div>
+                    <h3>வயிற்றுப்போக்கு</h3>
+                    <p>செரிமான பிரச்சினைகளுக்கான தீர்வுகள்</p>
+                </div>
+                <div class="problem-card" data-problem="cold">
+                    <div class="problem-icon">🤧</div>
+                    <h3>சளி & இருமல்</h3>
+                    <p>சளி மற்றும் இருமலுக்கான மருந்துகள்</p>
+                </div>
+                <div class="problem-card" data-problem="acidity">
+                    <div class="problem-icon">💊</div>
+                    <h3>அமிலத்தன்மை</h3>
+                    <p>வயிற்று அமிலத்தன்மை குறைக்கும் வழிகள்</p>
+                </div>
+                <div class="problem-card" data-problem="skin">
+                    <div class="problem-icon">🌸</div>
+                    <h3>தோல் பிரச்சினைகள்</h3>
+                    <p>தோல் நோய்களுக்கான இயற்கை மருந்துகள்</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>⚠️ <strong>முக்கியமான குறிப்பு:</strong> இந்த தகவல்கள் பாரம்பரிய அறிவின் அடிப்படையில் வழங்கப்படுகின்றன.
+                கடுமையான நோய்களுக்கு மருத்துவரை அணுகவும்.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
